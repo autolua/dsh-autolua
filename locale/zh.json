@@ -1,0 +1,7 @@
+{
+    "meta": {
+        "title": "AutoLua",
+        "description": "直接管理本机 AutoLua 工程，并在已连接的 AutoLua 设备上运行。",
+        "detail": "README.md"
+    }
+}

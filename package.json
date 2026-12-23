@@ -1,0 +1,53 @@
+{
+    "name": "dsh-autolua",
+    "version": "0.1.0",
+    "description": "AutoLua project and device automation for DSH",
+    "icon": "./icon.png",
+    "license": "MIT",
+    "author": "AutoLua Team",
+    "private": true,
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "test": "node test/run.mjs",
+        "verify": "node verify.mjs"
+    },
+    "exports": {
+        ".": "./index.js",
+        "./tool-catalog.js": "./tool-catalog.js",
+        "./locale/*.json": "./locale/*.json",
+        "./icon": "./icon.png",
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "index.js",
+        "adb.js",
+        "service.js",
+        "tool-catalog.js",
+        "base-tool-catalog.js",
+        "project.js",
+        "devserver.js",
+        "lib/**",
+        "skills/**",
+        "demo/login_result.png",
+        "demo/natural-language-codegen.png",
+        "demo/run-and-troubleshoot.png",
+        "cordis.patch.yml",
+        "locale/*.json",
+        "icon.png",
+        "LICENSE",
+        "THIRD_PARTY_NOTICES.md",
+        "README.md",
+        "README.en.md",
+        "test/**",
+        "vendor/**"
+    ],
+    "engines": {
+        "dsh": ">=0.2.2-rc.5"
+    },
+    "dsh": {
+        "bundle": {
+            "patch": "./cordis.patch.yml"
+        }
+    }
+}

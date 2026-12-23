@@ -1,0 +1,7 @@
+{
+    "meta": {
+        "title": "AutoLua",
+        "description": "Manage local AutoLua projects and run them on a connected AutoLua device.",
+        "detail": "README.en.md"
+    }
+}
